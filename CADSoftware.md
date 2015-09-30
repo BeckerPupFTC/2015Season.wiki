@@ -1,0 +1,1 @@
+http://www.autodesk.com/education/competitions-and-events/first/recommended-software
