@@ -1,3 +1,3 @@
 Welcome to the 2015Season wiki!
 
-[Fonts]
+[Fonts](Fonts)
